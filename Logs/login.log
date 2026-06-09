@@ -1,0 +1,4 @@
+2026-06-05 15:22:15,963 - hrm_frame.utilities.customLogger - INFO - Visiting OrangeHRM site
+2026-06-05 15:22:24,263 - hrm_frame.utilities.customLogger - INFO - Entering username
+2026-06-05 15:22:25,063 - hrm_frame.utilities.customLogger - INFO - Entering password
+2026-06-05 15:22:25,393 - hrm_frame.utilities.customLogger - INFO - Clicking login button
